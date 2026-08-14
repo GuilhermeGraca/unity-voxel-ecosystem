@@ -1,6 +1,6 @@
 # Unity Voxel Ecosystem
 
-![Unity Voxel Ecosystem](preview/hero-image.png) *(Note: Replace with your best screenshot)*
+![Unity Voxel Ecosystem](preview/PRJ_allanimals_and_raysensordisplay.png)
 
 A procedural voxel-based living world built in Unity, integrating custom procedural generation and autonomous agents trained with Reinforcement Learning (ML-Agents).
 
@@ -28,14 +28,14 @@ This repository contains the source code for a multi-phase project focused on cr
 ## 🖼️ Media & Previews
 
 ### World Generation
-![Procedural Terrain](preview/terrain.png) *(Note: Add your screenshot here)*
+![ML-Agents Training Area](preview/mlagentstrainingarea.png)
 
 ### ML-Agents Training (TensorBoard)
-![TensorBoard Training Graphs](preview/tensorboard.png) *(Note: Add the TensorBoard print here)*
+![TensorBoard Training Graphs](preview/tensorboard.png)
 *Demonstration of the agent's convergence using Reward Shaping vs Sparse Rewards.*
 
 ### The Living Ecosystem
-![Living World](preview/animals.png) *(Note: Add the training area or final animals print here)*
+![Living World](preview/PRJ_allanimals_and_raysensordisplay.png)
 
 ## 🛠️ Technologies Used
 *   **Engine**: Unity 3D
