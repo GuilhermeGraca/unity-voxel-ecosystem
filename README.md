@@ -86,10 +86,10 @@ The primary goal of this project is to build a complex virtual environment that 
 ### Features & Key Highlights
 
 #### The Living World (Final Integration)
-* **Dynamic Ecosystem**: Merges procedural terrain with Reinforcement Learning agents. Animals spawn according to their biomes and adapt dynamically to player-made block modifications.
+* **Dynamic Ecosystem**: Merges procedural terrain with Reinforcement Learning agents. Animals spawn according to their biomes and adapt dynamically to player-made block modifications. *(See the video demonstration at the top of this page).*
 <div align="center">
-  <video src="preview/worldandagentintegrationproject.mp4" width="800" controls></video>
-  <p align="center"><em>Video demonstration of the fully integrated ecosystem where procedurally generated terrain is populated by autonomous agents.</em></p>
+  <img src="preview/biomatemperadoprojetovistodefora.png" alt="Temperate Biome Overview" width="800">
+  <p align="center"><em>Overview of the procedurally generated temperate biome.</em></p>
   <img src="preview/PRJ_allanimals_and_raysensordisplay.png" alt="All animals and ray sensor display" width="800" style="margin-top: 10px;">
   <p align="center"><em>Showcase of the various animal models integrated into the project along with their debug ray perception sensors used for obstacle avoidance.</em></p>
 </div>
