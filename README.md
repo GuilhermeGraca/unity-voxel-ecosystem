@@ -1,54 +1,163 @@
-# Unity Voxel Ecosystem
+<a id="readme-top"></a>
 
-![Unity Voxel Ecosystem](preview/PRJ_allanimals_and_raysensordisplay.png)
+<!-- PROJECT LOGO & HEADER -->
+<br />
+<div align="center">
+  <a href="https://github.com/GuilhermeGraca/unity-voxel-ecosystem">
+    <img src="preview/PRJ_allanimals_and_raysensordisplay.png" alt="Project Logo" width="100" height="100" style="border-radius: 8px; object-fit: cover;">
+  </a>
 
-A procedural voxel-based living world built in Unity, integrating custom procedural generation and autonomous agents trained with Reinforcement Learning (ML-Agents).
+  <h3 align="center">Unity Voxel Ecosystem</h3>
 
-This repository contains the source code for a multi-phase project focused on creating a performant, dynamic, and interactive 3D ecosystem.
+  <p align="center">
+    A procedural 3D world engine combined with autonomous agents driven by Reinforcement Learning. It creates a dynamic ecosystem where creatures navigate and interact with a generated terrain in real time.
+    <br />
+    <br />
+    <a href="#about-the-project"><strong>Explore the Documentation »</strong></a>
+    <br />
+    <br />
+    <a href="https://github.com/GuilhermeGraca/unity-voxel-ecosystem/issues">Report Bug</a>
+    &middot;
+    <a href="https://github.com/GuilhermeGraca/unity-voxel-ecosystem/issues">Request Feature</a>
+  </p>
+</div>
 
-## 🌟 Key Features
-
-### 1. Procedural World Generation
-*   **Infinite Voxel Engine**: Dynamic chunk-based loading system (96 blocks high) for a seamless infinite world.
-*   **Biome Diversity**: Generates Temperate, Desert, and Ice biomes using Perlin Noise and Fractal Brownian Motion (FBm).
-*   **Underground Exploration**: Complex cave networks generated via 3D Perlin Noise and "Worms", featuring depth-based stochastic ore distribution.
-*   **Highly Optimized**: Implements Face Culling (Internal and Cross-Chunk), dynamic Texture Atlasing, and asynchronous generation using Coroutines to maintain high frame rates.
-
-### 2. Autonomous Agents (ML-Agents)
-*   **Reinforcement Learning**: Animals trained using the Proximal Policy Optimization (PPO) algorithm.
-*   **Dynamic Navigation**: Agents use 3D Ray Perception Sensors to navigate the procedural terrain, actively avoiding obstacles (Cacti/Walls) and holes in the terrain.
-*   **Continuous Actions**: Realistic, non-robotic movement using continuous acceleration and rotation.
-*   **Reward Shaping**: Custom reward functions that encourage forward exploration and penalize excessive rotation to prevent getting stuck.
-
-### 3. LLM Virtual Agent Integration
-*   **Conversational AI (M.A.I.A.)**: Integration with a local LLM (Llama 3.2:3b) to drive a passive-aggressive ship AI.
-*   **Tool Calling**: The AI interprets player intent and physically interacts with the 3D world (triggering alarms, dispensing rations).
-*   **Sliding Window Memory**: Efficient FIFO memory management to maintain conversational context without overloading local hardware.
-
-## 🖼️ Media & Previews
-
-### World Generation
-![ML-Agents Training Area](preview/mlagentstrainingarea.png)
-
-### ML-Agents Training (TensorBoard)
-![TensorBoard Training Graphs](preview/tensorboard.png)
-*Demonstration of the agent's convergence using Reward Shaping vs Sparse Rewards.*
-
-### The Living Ecosystem
-![Living World](preview/PRJ_allanimals_and_raysensordisplay.png)
-
-## 🛠️ Technologies Used
-*   **Engine**: Unity 3D
-*   **Language**: C#
-*   **AI/ML**: Unity ML-Agents, Python, PyTorch, TensorBoard
-*   **LLM**: Llama 3.2:3b (Local Inference)
-
-## 🚀 How to Run
-
-1. Clone the repository.
-2. Open the project in Unity.
-3. Open the `MainScene`.
-4. Press **Play** to explore the procedurally generated world and observe the autonomous agents.
+<!-- TABLE OF CONTENTS -->
+<details>
+  <summary>Table of Contents</summary>
+  <ol>
+    <li>
+      <a href="#about-the-project">About The Project</a>
+      <ul>
+        <li><a href="#built-with">Built With</a></li>
+        <li><a href="#features--key-highlights">Features & Key Highlights</a></li>
+      </ul>
+    </li>
+    <li><a href="#lessons-learned">Lessons Learned</a></li>
+    <li>
+      <a href="#getting-started">Getting Started</a>
+      <ul>
+        <li><a href="#prerequisites">Prerequisites</a></li>
+        <li><a href="#installation--running-locally">Installation & Running Locally</a></li>
+      </ul>
+    </li>    
+    <li><a href="#usage">Usage</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#acknowledgments">Acknowledgments</a></li>
+  </ol>
+</details>
 
 ---
-*Developed as part of the "Interação em Ambientes Virtuais" course at ISEL (Instituto Superior de Engenharia de Lisboa).*
+
+<!-- ABOUT THE PROJECT -->
+## About The Project
+
+<div align="center">
+  <video src="preview/worldandagentintegrationproject.mp4" width="800" controls></video>
+  <br />
+  <p align="center">
+    <em>If the embedded video above is not displaying correctly, <a href="preview/worldandagentintegrationproject.mp4"><strong>click here to watch/download the video demo »</strong></a></em>
+  </p>
+</div>
+<br />
+
+This repository contains **Unity Voxel Ecosystem**, an academic project developed from scratch for the *Interação em Ambientes Virtuais* course at **ISEL (Instituto Superior de Engenharia de Lisboa)**.
+
+The primary goal of this project is to build a complex virtual environment that merges procedural voxel generation with intelligent autonomous entities. The project is divided into specific development axes. It was developed in collaboration with Marta Garcia. Marta was responsible for Axis 3 focusing on LLMs, and the vegetation and biomes features in Axis 1. I was responsible for the remaining world generation, the Reinforcement Learning agents in Axis 2, and the final integration of the ecosystem.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+### Built With
+
+* [![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com/)
+* [![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)](https://docs.microsoft.com/en-us/dotnet/csharp/)
+* [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+* [![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+### Features & Key Highlights
+
+* **The Living World Ecosystem**: Merges procedural terrain with Reinforcement Learning agents. Animals spawn according to their biomes and adapt dynamically to player-made block modifications.
+* **Procedural Voxel Engine (Axis 1)**: Generates infinite chunks using noise algorithms. It includes optimized face culling, dynamic texture atlases and asynchronous chunk loading to ensure smooth performance.
+* **Autonomous Agents (Axis 2)**: Features animals trained with Proximal Policy Optimization using ML-Agents. They use 3D ray sensors to navigate the terrain and avoid physical obstacles fluidly.
+* **LLM Virtual Agent (Axis 3)**: Acts as a proof of concept connecting a local Llama 3.2 model to game actions. It was kept separate from the final ecosystem due to hardware constraints with the smaller model size.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- LESSONS LEARNED -->
+## Lessons Learned
+
+* **Procedural Generation**: Mastered noise algorithms and complex data structures to build infinite and optimized 3D voxel landscapes from scratch.
+* **Reinforcement Learning**: Learned to design effective reward functions and train ML-Agents for smooth autonomous navigation without hardcoded paths.
+* **Performance Optimization**: Consolidated core knowledge on mesh building, face culling logic and Unity Coroutines to maintain high rendering frame rates.
+* **LLM Tool Calling**: Understood how to map natural language outputs to physical game mechanics using sliding window memory and function calling.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- GETTING STARTED -->
+## Getting Started
+
+Follow these instructions to set up a local copy of the project on your machine.
+
+### Prerequisites
+
+* Unity 3D (version 2022.3 or similar recommended)
+* Python (for ML-Agents training capabilities)
+* Git
+
+### Installation & Running Locally
+
+1. **Clone the repository**:
+   ```sh
+   git clone https://github.com/GuilhermeGraca/unity-voxel-ecosystem.git
+   ```
+2. **Open the project in Unity**:
+   * Launch Unity Hub and click on "Open".
+   * Select the cloned `unity-voxel-ecosystem` folder.
+3. **Run the simulation**:
+   * Open the `MainScene` located in your Scenes folder.
+   * Press the Play button in the Unity Editor to explore the generated world and observe the agents.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- USAGE -->
+## Usage
+
+You can interact with the ecosystem directly in the Unity Editor. As a player, you can move around the procedural world and place or remove blocks. The autonomous agents will detect these changes in real time and adjust their paths to avoid new obstacles or navigate around holes. 
+
+To train new agents or modify existing behaviors, you can use the provided `.yaml` configuration files in conjunction with the ML-Agents command line tools.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- CONTACT -->
+## Contact
+
+Guilherme Graça - [LinkedIn](https://www.linkedin.com/in/guilhermegraca/) - [GitHub](https://github.com/GuilhermeGraca)
+
+Project Link: [https://github.com/GuilhermeGraca/unity-voxel-ecosystem](https://github.com/GuilhermeGraca/unity-voxel-ecosystem)
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- ACKNOWLEDGMENTS -->
+## Acknowledgments
+
+* **ISEL - Instituto Superior de Engenharia de Lisboa**: For providing the academic environment and resources necessary to develop this project.
+* **Professor Diogo Cabral**: For the guidance and support throughout the *Interação em Ambientes Virtuais* course.
+* **Marta Garcia**: For the excellent collaboration and development of the LLM systems and biome vegetation.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
