@@ -1,0 +1,24 @@
+behaviors:
+  AgentWander:
+    trainer_type: ppo # algoritmo Proximal Policy Optimization - PPO
+    hyperparameters:
+      batch_size: 1024 # nr de experiências que recolhe antes de atualizar o "cérebro"
+      buffer_size: 10240 # Capacidade total da memória antes de treinar os batches
+      learning_rate: 3.0e-4 # Velocidade a que o agente aprende - muito alto é instavel e mt baixo é lento
+      beta: 5.0e-3 # força o agente a explorar ações diferentes
+      epsilon: 0.2 # limita o quão drásticas podem ser as mudanças na rede neuronal de cada vez
+      lambd: 0.95 # ajuda a equilibrar o quão o agente confia em recompensas futuras vs imediatas
+      num_epoch: 3 # nr de  vezes revê a mesma memória de experiências durante uma atualização
+      learning_rate_schedule: linear # faz a velocidade de aprendizagem diminuir gradualmente ao longo do tempo
+    network_settings:
+      normalize: false # ALTERADO. Como só usamos Ray Sensors, os valores já vêm normalizados entre 0 e 1.
+      hidden_units: 128 # O número de "neurónios" artificiais por camada (128 é ideal para tarefas não muito complexas).
+      num_layers: 2 # O número de camadas ocultas na rede, 2 é suficiente para navegação 3D base
+    reward_signals:
+      extrinsic:
+        gamma: 0.99 # Fator de desconto, 0.99  - planeia a longo prazo
+        strength: 1.0 # multiplier da recompensa
+    keep_checkpoints: 5 # nr de backups do modelo treinado guarda no disco
+    max_steps: 500000 # ALTERADO. Tarefas de desvio simples aprendem-se rápido - as 500000 chega e sobra
+    time_horizon: 64 # nr de passos de simulação decorrem até recolher a experiência para treinar
+    summary_freq: 10000 # De quantos em quantos passos imprime um resumo de estatísticas na consola e no tensorboard
