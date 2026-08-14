@@ -156,8 +156,12 @@ Follow these instructions to set up a local copy of the project on your machine.
    * Launch Unity Hub and click on "Open".
    * Select the cloned `unity-voxel-ecosystem` folder.
 3. **Run the simulation**:
-   * Open the `MainScene` located in your Scenes folder.
-   * Press the Play button in the Unity Editor to explore the generated world and observe the agents.
+   * Navigate to `Assets/Scenes/` in the Unity Editor. You can open any of the following scenes to test the different axes of the project:
+     * `Project.unity` - The final integrated living world (Axes 1 & 2 combined).
+     * `SimpleVoxelWorld.unity` - Just the procedural world generation (Axis 1).
+     * `MLAgents_TrainingArea.unity` - The arena used to train the animals (Axis 2).
+     * `LLM_Integration.unity` - The interactive spaceship scenario with M.A.I.A. (Axis 3).
+   * Press the Play button in the Unity Editor to start the simulation for the selected scene.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
