@@ -53,7 +53,11 @@
 ## About The Project
 
 <div align="center">
-  <video src="preview/worldandagentintegrationproject.mp4" width="800" controls></video>
+
+
+https://github.com/user-attachments/assets/f64726de-68d6-47d7-94fc-593870018d2e
+
+
   <br />
   <p align="center">
     <em>If the embedded video above is not displaying correctly, <a href="preview/worldandagentintegrationproject.mp4"><strong>click here to watch/download the video demo »</strong></a></em>
@@ -97,7 +101,11 @@ The primary goal of this project is to build a complex virtual environment that 
 #### Axis 1: Procedural Voxel Engine
 * **Infinite Terrain**: Generates infinite chunks using noise algorithms. It includes optimized face culling, dynamic texture atlases and asynchronous chunk loading to ensure smooth performance.
 <div align="center">
-  <video src="preview/justworldDemo.mp4" width="800" controls></video>
+
+
+https://github.com/user-attachments/assets/701cb91a-ad53-4940-b542-5640eecf3c4b
+
+
   <p align="center"><em>Real-time demonstration of the procedural voxel engine generating chunks and biomes as the player explores.</em></p>
 </div>
 
@@ -108,14 +116,22 @@ The primary goal of this project is to build a complex virtual environment that 
   <p align="center"><em>The multi-agent training arena where agents learn to navigate and avoid obstacles simultaneously.</em></p>
   <img src="preview/tensorboard.png" alt="TensorBoard Results" width="800" style="margin-top: 10px;">
   <p align="center"><em>TensorBoard metrics showing the training progress, comparing the performance of sparse rewards against reward shaping.</em></p>
-  <video src="preview/resultadotreinamentosparsevsrewardshapping.mp4" width="800" controls style="margin-top: 10px;"></video>
+
+
+https://github.com/user-attachments/assets/65a4d6a8-4b76-4184-bb37-184754a7048e
+
+
   <p align="center"><em>Comparison of the final agents' behavior trained with a sparse reward system versus a reward shaping approach.</em></p>
 </div>
 
 #### Axis 3: LLM Virtual Agent
 * **Conversational AI**: Proof of concept connecting a local Llama 3.2 model to game actions. It was kept separate from the final ecosystem due to hardware constraints with the smaller model size.
 <div align="center">
-  <video src="preview/demoEixo3LLM.mp4" width="800" controls></video>
+
+
+https://github.com/user-attachments/assets/75776819-7f3b-4a1d-a2cb-8dcca057488e
+
+
   <p align="center"><em>Proof of concept showing the player interacting with M.A.I.A., the LLM-powered virtual agent, triggering physical changes in the environment via tool calling.</em></p>
 </div>
 
