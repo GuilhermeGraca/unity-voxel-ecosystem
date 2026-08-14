@@ -71,10 +71,13 @@ The primary goal of this project is to build a complex virtual environment that 
 
 ### Built With
 
-* [![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com/)
-* [![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)](https://docs.microsoft.com/en-us/dotnet/csharp/)
-* [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-* [![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+* [![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com/) - Core game engine for rendering, physics, and running the simulation.
+* [![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)](https://docs.microsoft.com/en-us/dotnet/csharp/) - Primary language for procedural world generation and Unity scripting.
+* [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/) - Used to run the ML-Agents training environment and tools.
+* [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/) - Backend deep learning framework used by ML-Agents to train the neural networks (PPO algorithm).
+* **Unity ML-Agents Toolkit** - Framework used to train the autonomous agents via Reinforcement Learning and run `.onnx` inferences in-game.
+* **TensorBoard** - Used for tracking, visualizing, and comparing the training metrics (Reward Shaping vs Sparse Rewards).
+* **Llama 3.2:3b** - The Local Large Language Model used as the brain for the M.A.I.A. conversational agent in Axis 3.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
