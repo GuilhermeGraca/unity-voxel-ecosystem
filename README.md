@@ -85,31 +85,35 @@ The primary goal of this project is to build a complex virtual environment that 
 #### The Living World (Final Integration)
 * **Dynamic Ecosystem**: Merges procedural terrain with Reinforcement Learning agents. Animals spawn according to their biomes and adapt dynamically to player-made block modifications.
 <div align="center">
-  <img src="preview/PRJ_allanimals_and_raysensordisplay.png" alt="All animals and ray sensor display" width="800" style="margin-top: 10px; margin-bottom: 10px;">
-  <br/>
   <video src="preview/worldandagentintegrationproject.mp4" width="800" controls></video>
+  <p align="center"><em>Video demonstration of the fully integrated ecosystem where procedurally generated terrain is populated by autonomous agents.</em></p>
+  <img src="preview/PRJ_allanimals_and_raysensordisplay.png" alt="All animals and ray sensor display" width="800" style="margin-top: 10px;">
+  <p align="center"><em>Showcase of the various animal models integrated into the project along with their debug ray perception sensors used for obstacle avoidance.</em></p>
 </div>
 
 #### Axis 1: Procedural Voxel Engine
 * **Infinite Terrain**: Generates infinite chunks using noise algorithms. It includes optimized face culling, dynamic texture atlases and asynchronous chunk loading to ensure smooth performance.
 <div align="center">
   <video src="preview/justworldDemo.mp4" width="800" controls></video>
+  <p align="center"><em>Real-time demonstration of the procedural voxel engine generating chunks and biomes as the player explores.</em></p>
 </div>
 
 #### Axis 2: Autonomous Agents
 * **Reinforcement Learning**: Features animals trained with Proximal Policy Optimization using ML-Agents. They use 3D ray sensors to navigate the terrain and avoid physical obstacles fluidly.
 <div align="center">
-  <img src="preview/mlagentstrainingarea.png" alt="ML-Agents Training Area" width="800" style="margin-top: 10px; margin-bottom: 10px;">
-  <br/>
-  <img src="preview/tensorboard.png" alt="TensorBoard Results" width="800" style="margin-top: 10px; margin-bottom: 10px;">
-  <br/>
-  <video src="preview/resultadotreinamentosparsevsrewardshapping.mp4" width="800" controls></video>
+  <img src="preview/mlagentstrainingarea.png" alt="ML-Agents Training Area" width="800" style="margin-top: 10px;">
+  <p align="center"><em>The multi-agent training arena where agents learn to navigate and avoid obstacles simultaneously.</em></p>
+  <img src="preview/tensorboard.png" alt="TensorBoard Results" width="800" style="margin-top: 10px;">
+  <p align="center"><em>TensorBoard metrics showing the training progress, comparing the performance of sparse rewards against reward shaping.</em></p>
+  <video src="preview/resultadotreinamentosparsevsrewardshapping.mp4" width="800" controls style="margin-top: 10px;"></video>
+  <p align="center"><em>Comparison of the final agents' behavior trained with a sparse reward system versus a reward shaping approach.</em></p>
 </div>
 
 #### Axis 3: LLM Virtual Agent
 * **Conversational AI**: Proof of concept connecting a local Llama 3.2 model to game actions. It was kept separate from the final ecosystem due to hardware constraints with the smaller model size.
 <div align="center">
   <video src="preview/demoEixo3LLM.mp4" width="800" controls></video>
+  <p align="center"><em>Proof of concept showing the player interacting with M.A.I.A., the LLM-powered virtual agent, triggering physical changes in the environment via tool calling.</em></p>
 </div>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
