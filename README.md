@@ -192,4 +192,10 @@ Project Link: [https://github.com/GuilhermeGraca/unity-voxel-ecosystem](https://
 * **Professor Diogo Cabral**: For the guidance and support throughout the *Interação em Ambientes Virtuais* course.
 * **Marta Garcia**: For the excellent collaboration and development of the LLM systems and biome vegetation.
 
+### Third-Party Assets
+* [**Modular Sci-Fi Corridor**](https://assetstore.unity.com/) (Unity Asset Store) - Used for the claustrophobic spaceship interior in the Axis 3 LLM simulation.
+* [**Cozy Voxel Skybox Free by VoxelNest**](https://assetstore.unity.com/) (Unity Asset Store) - Used for the immersive voxel-style skyboxes in the living world.
+* **VoxBox / Voxel Animals** - Imported 3D models used to bring life to the different biomes (Fox, Deer, Dog, Giraffe, Elephant, Cheetah, Rabbit, Cat, Bear).
+* [**Unity Starter Assets**](https://assetstore.unity.com/) - Used as the foundation for the player's first-person movement and physics interaction.
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
