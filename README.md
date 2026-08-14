@@ -4,7 +4,7 @@
 <br />
 <div align="center">
   <a href="https://github.com/GuilhermeGraca/unity-voxel-ecosystem">
-    <img src="preview/PRJ_allanimals_and_raysensordisplay.png" alt="Project Logo" width="100" height="100" style="border-radius: 8px; object-fit: cover;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Unity_2021.svg" alt="Project Logo" width="100" height="100" style="object-fit: contain;">
   </a>
 
   <h3 align="center">Unity Voxel Ecosystem</h3>
@@ -82,10 +82,35 @@ The primary goal of this project is to build a complex virtual environment that 
 
 ### Features & Key Highlights
 
-* **The Living World Ecosystem**: Merges procedural terrain with Reinforcement Learning agents. Animals spawn according to their biomes and adapt dynamically to player-made block modifications.
-* **Procedural Voxel Engine (Axis 1)**: Generates infinite chunks using noise algorithms. It includes optimized face culling, dynamic texture atlases and asynchronous chunk loading to ensure smooth performance.
-* **Autonomous Agents (Axis 2)**: Features animals trained with Proximal Policy Optimization using ML-Agents. They use 3D ray sensors to navigate the terrain and avoid physical obstacles fluidly.
-* **LLM Virtual Agent (Axis 3)**: Acts as a proof of concept connecting a local Llama 3.2 model to game actions. It was kept separate from the final ecosystem due to hardware constraints with the smaller model size.
+#### The Living World (Final Integration)
+* **Dynamic Ecosystem**: Merges procedural terrain with Reinforcement Learning agents. Animals spawn according to their biomes and adapt dynamically to player-made block modifications.
+<div align="center">
+  <img src="preview/PRJ_allanimals_and_raysensordisplay.png" alt="All animals and ray sensor display" width="800" style="margin-top: 10px; margin-bottom: 10px;">
+  <br/>
+  <video src="preview/worldandagentintegrationproject.mp4" width="800" controls></video>
+</div>
+
+#### Axis 1: Procedural Voxel Engine
+* **Infinite Terrain**: Generates infinite chunks using noise algorithms. It includes optimized face culling, dynamic texture atlases and asynchronous chunk loading to ensure smooth performance.
+<div align="center">
+  <video src="preview/justworldDemo.mp4" width="800" controls></video>
+</div>
+
+#### Axis 2: Autonomous Agents
+* **Reinforcement Learning**: Features animals trained with Proximal Policy Optimization using ML-Agents. They use 3D ray sensors to navigate the terrain and avoid physical obstacles fluidly.
+<div align="center">
+  <img src="preview/mlagentstrainingarea.png" alt="ML-Agents Training Area" width="800" style="margin-top: 10px; margin-bottom: 10px;">
+  <br/>
+  <img src="preview/tensorboard.png" alt="TensorBoard Results" width="800" style="margin-top: 10px; margin-bottom: 10px;">
+  <br/>
+  <video src="preview/resultadotreinamentosparsevsrewardshapping.mp4" width="800" controls></video>
+</div>
+
+#### Axis 3: LLM Virtual Agent
+* **Conversational AI**: Proof of concept connecting a local Llama 3.2 model to game actions. It was kept separate from the final ecosystem due to hardware constraints with the smaller model size.
+<div align="center">
+  <video src="preview/demoEixo3LLM.mp4" width="800" controls></video>
+</div>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
