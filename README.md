@@ -4,7 +4,11 @@
 <br />
 <div align="center">
   <a href="https://github.com/GuilhermeGraca/unity-voxel-ecosystem">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Unity_2021.svg" alt="Project Logo" width="100" height="100" style="background-color: white; border-radius: 10px; padding: 10px; object-fit: contain;">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="preview/Unity_White.svg">
+      <source media="(prefers-color-scheme: light)" srcset="preview/Unity_2021.svg">
+      <img alt="Project Logo" src="preview/Unity_2021.svg" width="100" height="100">
+    </picture>
   </a>
 
   <h3 align="center">Unity Voxel Ecosystem</h3>
