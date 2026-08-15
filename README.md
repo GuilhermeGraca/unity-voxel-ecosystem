@@ -4,7 +4,7 @@
 <br />
 <div align="center">
   <a href="https://github.com/GuilhermeGraca/unity-voxel-ecosystem">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Unity_2021.svg" alt="Project Logo" width="100" height="100" style="object-fit: contain;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Unity_2021.svg" alt="Project Logo" width="100" height="100" style="background-color: white; border-radius: 10px; padding: 10px; object-fit: contain;">
   </a>
 
   <h3 align="center">Unity Voxel Ecosystem</h3>
@@ -69,6 +69,8 @@ This repository contains **Unity Voxel Ecosystem**, an academic project develope
 
 The primary goal of this project is to build a complex virtual environment that merges procedural voxel generation with intelligent autonomous entities. The project is divided into specific development axes. It was developed in collaboration with Marta Garcia. Marta was responsible for Axis 3 focusing on LLMs, and the vegetation and biomes features in Axis 1. I was responsible for the remaining world generation, the Reinforcement Learning agents in Axis 2, and the final integration of the ecosystem.
 
+> **Note:** More detailed academic documentation (PDF reports) explaining the implementation of each axis of the project can be found in the [`academic-documentation/`](academic-documentation/) folder.
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ---
@@ -90,7 +92,10 @@ The primary goal of this project is to build a complex virtual environment that 
 ### Features & Key Highlights
 
 #### The Living World (Final Integration)
-* **Dynamic Ecosystem**: Merges procedural terrain with Reinforcement Learning agents. Animals spawn according to their biomes and adapt dynamically to player-made block modifications. *(See the video demonstration at the top of this page).*
+* **Dynamic Ecosystem**: Merges procedural terrain with Reinforcement Learning agents. 
+* **Biome-Specific Spawning**: Animals are dynamically instantiated based on the biome they are in (e.g., foxes and deer in temperate zones, elephants and giraffes in deserts, polar bears in ice biomes).
+* **Real-Time Responsiveness**: Agents adapt instantly to the player's actions. Placing or removing blocks, such as creating a cactus trap, immediately causes the animals to adjust their paths to avoid the new obstacles.
+* **Invisible Boundaries**: Uses invisible colliders tagged as `Wall` at cave entrances and around vegetation to allow the AI to perceive and avoid complex terrain features without needing retraining.
 <div align="center">
   <img src="preview/biomatemperadoprojetovistodefora.png" alt="Temperate Biome Overview" width="800">
   <p align="center"><em>Overview of the procedurally generated temperate biome.</em></p>
@@ -99,7 +104,9 @@ The primary goal of this project is to build a complex virtual environment that 
 </div>
 
 #### Axis 1: Procedural Voxel Engine
-* **Infinite Terrain**: Generates infinite chunks using noise algorithms. It includes optimized face culling, dynamic texture atlases and asynchronous chunk loading to ensure smooth performance.
+* **Infinite Terrain Generation**: Creates infinite chunks seamlessly using 3D noise algorithms.
+* **Performance Optimization**: Features advanced face culling, dynamic texture atlases, and asynchronous chunk loading to maintain high framerates.
+* **Player Interaction**: Includes a robust block placement/removal system with a hotbar, crosshair, and an extensive palette of materials.
 <div align="center">
 
 
@@ -110,10 +117,12 @@ https://github.com/user-attachments/assets/701cb91a-ad53-4940-b542-5640eecf3c4b
 </div>
 
 #### Axis 2: Autonomous Agents
-* **Reinforcement Learning**: Features animals trained with Proximal Policy Optimization using ML-Agents. They use 3D ray sensors to navigate the terrain and avoid physical obstacles fluidly.
+* **Reinforcement Learning**: Animals are trained using Proximal Policy Optimization (PPO) via Unity ML-Agents.
+* **Spatial Awareness**: Agents use 3D Ray Perception Sensors to navigate the uneven terrain and avoid physical obstacles fluidly.
+* **Decoupled Movement**: The AI only decides intentions (accelerate, turn), while the game engine's physics handle gravity and actual movement, preventing glitches on uneven terrain.
 <div align="center">
   <img src="preview/mlagentstrainingarea.png" alt="ML-Agents Training Area" width="800" style="margin-top: 10px;">
-  <p align="center"><em>The multi-agent training arena where agents learn to navigate and avoid obstacles simultaneously.</em></p>
+  <p align="center"><em>The multi-agent training area consists of several identical arenas running simultaneously to train the same model. This significantly accelerates the learning process because the agents can gather multiple varied experiences concurrently.</em></p>
   <img src="preview/tensorboard.png" alt="TensorBoard Results" width="800" style="margin-top: 10px;">
   <p align="center"><em>TensorBoard metrics showing the training progress, comparing the performance of sparse rewards against reward shaping.</em></p>
 
@@ -125,7 +134,8 @@ https://github.com/user-attachments/assets/65a4d6a8-4b76-4184-bb37-184754a7048e
 </div>
 
 #### Axis 3: LLM Virtual Agent
-* **Conversational AI**: Proof of concept connecting a local Llama 3.2 model to game actions. It was kept separate from the final ecosystem due to hardware constraints with the smaller model size.
+* **Conversational AI**: A proof-of-concept integrating a local Llama 3.2 model with game actions. It was kept separate from the final ecosystem due to hardware constraints with the smaller model size.
+* **Function Calling**: Translates natural language commands into physical world modifications using sliding window memory and function calling.
 <div align="center">
 
 
